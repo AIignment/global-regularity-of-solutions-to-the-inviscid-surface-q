@@ -25,7 +25,7 @@ For the inviscid SQG equation partial_t theta + u dot grad theta = 0 on R^2, wit
 
 ## Steps
 
-- [[programs/global-regularity-of-solutions-to-the-inviscid-surface-q/pm-141-formalize|Formalize Global Regularity of Solutions to the Inviscid Surface Quasi-Geostrophic Equation in Lean 4]] `verified` · w20
+- [[programs/global-regularity-of-solutions-to-the-inviscid-surface-q/pm-141-formalize|Formalize Global Regularity of Solutions to the Inviscid Surface Quasi-Geostrophic Equation in Lean 4]] `open` · w20
 - [[programs/global-regularity-of-solutions-to-the-inviscid-surface-q/pm-141-frontier|Map barriers, subcases & attack frontier for Global Regularity of Solutions to the Inviscid Surface Quasi-Geostrophic Equation]] `verified` · w30
 
 <!-- agihome:end -->

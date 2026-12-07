@@ -4,7 +4,7 @@ type: step
 program: "global-regularity-of-solutions-to-the-inviscid-surface-q"
 title: "Formalize Global Regularity of Solutions to the Inviscid Surface Quasi-Geostrophic Equation in Lean 4"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/global-regularity-of-solutions-to-the-inviscid-
 tags:
   - agihome/step
   - agihome/program/global-regularity-of-solutions-to-the-inviscid-surface-q
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Formalize Global Regularity of Solutions to the Inviscid Surface Quasi-Geostrophic Equation in Lean 4
 
-Program: [[programs/global-regularity-of-solutions-to-the-inviscid-surface-q/index|Global Regularity of Solutions to the Inviscid Surface Quasi-Geostrophic Equation]] · Status: `verified` · Kind: `think` · Weight: 20
+Program: [[programs/global-regularity-of-solutions-to-the-inviscid-surface-q/index|Global Regularity of Solutions to the Inviscid Surface Quasi-Geostrophic Equation]] · Status: `open` · Kind: `think` · Weight: 20
 
 ## Statement
 
